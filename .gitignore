@@ -1,0 +1,9 @@
+
+*
+rais_anonymized/
+*.bson
+
+
+!*.py
+!*.png
+!.gitignore
